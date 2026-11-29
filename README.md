@@ -1,5 +1,14 @@
 # Glenn Varshan
 
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Glenn-Varshan&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Glenn-Varshan&layout=compact&theme=tokyonight&hide_border=true" height="165" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Glenn-Varshan&theme=tokyonight&hide_border=true" />
+</p>
+
 **Undergraduate Student, IIT Madras | AI/ML Engineer**
 Large Language Models · Retrieval-Augmented Generation · Multi-Agent Systems · NLP · Computer Vision
 
