@@ -46,6 +46,6 @@ Full-stack grocery store application with a Vue.js frontend and a Flask backend.
 
 ## Contact
 
-- LinkedIn: [your-linkedin-url](https://www.linkedin.com/in/glenn-varshan-76b237248/)
+- LinkedIn: [Glenn-Varshan](https://www.linkedin.com/in/glenn-varshan-76b237248/)
 - Email: gvarshan10@gmail.com
-- Portfolio: [[your-portfolio-url](https://glenn-varshan.github.io/)]
+- Portfolio: [GlennVarshan](https://glenn-varshan.github.io/)]
