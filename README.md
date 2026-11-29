@@ -36,9 +36,9 @@ Foundational setup for building simple AI agents, used to experiment with agent 
 *Technologies: Python*
 
 ### [Multimodal Misinformation Detector](https://github.com/Glenn-Varshan/Multimodal-Misinformation-Detector-Agent)
-Misinformation detection system that combines NLP and computer vision to analyze both textual and visual content. Forked from [gnikhilchand/Multimodal-Misinformation-Detector-Agent](https://github.com/gnikhilchand/Multimodal-Misinformation-Detector-Agent).
+Misinformation detection system that combines NLP and computer vision to analyze both textual and visual content.
 *Technologies: Python, Jupyter Notebook*
-<!-- Add one line on what you contributed or changed in this fork, e.g. "Extended the pipeline with X; evaluated on Y." -->
+
 
 ### [Grocery Store](https://github.com/Glenn-Varshan/grocery_store)
 Full-stack grocery store application with a Vue.js frontend and a Flask backend.
@@ -48,4 +48,4 @@ Full-stack grocery store application with a Vue.js frontend and a Flask backend.
 
 - LinkedIn: [Glenn-Varshan](https://www.linkedin.com/in/glenn-varshan-76b237248/)
 - Email: gvarshan10@gmail.com
-- Portfolio: [GlennVarshan](https://glenn-varshan.github.io/)]
+- Portfolio: [Glenn-Varshan-Portfolio](https://glenn-varshan.github.io/)
